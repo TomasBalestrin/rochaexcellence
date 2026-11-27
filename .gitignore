@@ -1,0 +1,15 @@
+# Fotos originais de pacientes e material-fonte (raiz do projeto).
+# Nao versionar: o repositorio e publico e as imagens clinicas
+# em alta resolucao sao identificaveis. A pasta site/img/ tem as
+# versoes tratadas que o site realmente usa.
+/*.png
+/*.jpg
+/*.jpeg
+
+# Sistema
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Logs
+*.log
