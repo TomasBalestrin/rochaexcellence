@@ -83,6 +83,28 @@ com setas, pontos, arraste e setas do teclado. Implementado com scroll-snap nati
 sem biblioteca. Para adicionar um caso, basta inserir outro `<article class="case">`
 dentro de `<div class="gallery">`, os pontos se recalculam sozinhos.
 
+## Formato das imagens
+
+Todas as imagens têm versão WebP, servida via `<picture>` com fallback JPEG/PNG
+para navegadores antigos. O navegador escolhe sozinho.
+
+| | JPEG/PNG | WebP | economia |
+|---|---|---|---|
+| Total | 3005 KB | 1398 KB | 53% |
+
+Ao trocar uma imagem, gere os dois formatos e mantenha o mesmo nome base.
+As WebP dos casos foram geradas dos originais (não dos JPEG), para evitar
+perda de qualidade acumulada.
+
+## Deploy na Vercel
+
+O `vercel.json` na raiz aponta `outputDirectory` para `site/`, então basta
+importar o repositório na Vercel: não há build, framework preset é "Other"
+e nenhum comando precisa ser configurado.
+
+O arquivo também define cache de um ano para imagens e assets estáticos,
+além de cabeçalhos básicos de segurança.
+
 ## Conformidade (CFO)
 
 A galeria traz aviso de autorização de uso e de variação de resultados, conforme o
